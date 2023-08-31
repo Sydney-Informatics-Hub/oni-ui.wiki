@@ -1,8 +1,12 @@
 Vocabulary
 
-### O-Crate
+### RO-Crate
 
-Any of the RO-Crate representations of the OMAA dataset
+Unless otherwise noted, an "RO-Crate" refers to a version of the OMAA collection
+
+### Test RO-Crate
+
+A small RO-Crate for testing the extensions, not necessarily based on OMAA
 
 ### Automated RO-Crate
 
